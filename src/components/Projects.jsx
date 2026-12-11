@@ -62,7 +62,7 @@ const Projects = () => {
       title: 'Web Camera App',
       description: 'Responsive web app using getUserMedia() and Canvas API to enable live preview, snapshots, filters, and downloads.',
       tags: ['HTML', 'CSS', 'JavaScript'],
-      image: '/logos/web camera.png',
+      image: '/logos/web camera.jpeg',,
       liveLink: 'https://akhila046.github.io/WebCamera/',
       githubLink: 'https://github.com/akhila046/WebCamera'
     },
