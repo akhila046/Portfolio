@@ -66,10 +66,10 @@ const Resume = () => {
           Download Resume
         </h3>
         <div style={{ display: 'flex', gap: '20px', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <a href="/Akhila_Ohmkumar_SDE_Resume.pdf" className="btn" download>
+          <a href="/Akhila_Ohmkumar_Resume Software Engineer -r.pdf" className="btn" download>
             <FaFilePdf /> Software Engineer Resume
           </a>
-          <a href="/Akhila_ohmkumar_DataAnalyst_Resume.pdf" className="btn" download>
+          <a href="/Akhila_Ohmkumar_  Resume - DA.pdf" className="btn" download>
             <FaFilePdf /> Data Analyst Resume
           </a>
         </div>
